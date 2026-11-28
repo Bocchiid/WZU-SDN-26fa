@@ -1,2 +1,4 @@
 *.tar.gz
 .venv
+__pycache__
+cisco-secure-client-win-5.1.13.177-predeploy-k9.zip
